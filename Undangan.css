@@ -1,0 +1,372 @@
+:root {
+    --ck: #d6c1a6;
+    --red: #8E1616;
+    --bg: black;
+    --shadow: 0 2px 2px rgb(0 0 0 /8.5);
+}
+
+body {
+    font-size: 1.2rem;
+    min-height: 4000px;
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.Opening::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(mempelai.jpeg);
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+    filter: blur(2px);
+}
+
+.Opening {
+    position: relative;
+    min-height: 111vh;
+}
+
+.Opening h1, .Opening h4, .Opening p{
+    text-shadow: var(--shadow);
+}
+
+.Opening h1 {
+    font-family: "Sacramento", cursive;
+    font-size: 6rem;
+}
+
+.Opening h4 {
+    font-size: 1.6rem;
+}
+
+/* Button buka undangan */
+#btnBuka {
+  background-color: var(--ck);   /* warna dasar (pink contoh) */
+  color: white;
+  transition: 0.3s;           /* animasi halus */
+}
+
+#btnBuka:hover {
+  background-color: #493628;   /* warna lebih gelap saat hover */
+  color: #fff;                 /* tetap putih */
+  transform: scale(1.05);      /* sedikit membesar */
+}
+
+/* responsif */
+/* laptop */
+@media (max-width :992px){
+    html {
+        font-size: 75%;
+    }
+}
+
+/* tablet */
+@media (max-width :768px){
+    html {
+        font-size: 65%;
+    }
+
+    .mynavbar .nav-link {
+        font-size: 2rem;
+        text-align: center;
+    }
+}
+
+/* mobile */
+@media (max-width :576px){
+    html {
+        font-size: 60%;
+    }
+    
+}
+
+/* Mempelai */
+.Mempelai {
+    background-size: cover;
+    min-height: 100vh;
+    margin-top: -6rem;
+    padding-top: 15rem;
+    background-color: var(--ck);
+    padding-top: 5rem;
+    padding-bottom: 10rem;
+}
+
+.Mempelai h2{
+    color: #493628;
+    font-family: 'sacramento';
+    font-size: 5rem;
+    font-weight: bold;
+    padding: 15px;
+}
+
+.Mempelai h3 {
+    color: #493628;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.Mempelai p {
+    font-size: 1.1rem;
+}
+
+.Mempelai .couple {
+    margin-top: 100px;
+}
+
+.Mempelai .couple h3 {
+    font-family: 'sacramento';
+    font-size: 2.4rem;
+}
+
+.Mempelai .couple img{
+    width: 100%;
+}
+
+/* Quotes */
+.Quotes {
+    background-image: url(bg-1.jpg); /* ganti dengan path gambar kamu */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    padding: 150px 20px; /* tambahkan padding agar konten tidak terlalu sempit */
+}
+
+.Quotes h2{
+    font-family: 'sacramento';
+    font-size: 5rem;
+    font-weight: bold;
+    color: #493628;
+}
+
+.Quotes h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.Quotes p {
+    font-size: 1.1rem;
+    color: #666;
+}
+
+/* Acara */
+.Acara {
+    background-color: var(--ck);
+    background-size: cover;
+    min-height: 70vh;
+    margin-top: -6rem;
+    padding-top: 15rem;
+    padding-bottom: 5rem;
+    padding-top: 10rem;
+    padding-bottom: 8rem;
+}
+
+.Acara h2{
+    color: #493628;
+    font-family: 'sacramento';
+    font-size: 5rem;
+    font-weight: bold;
+    margin: 20px;
+    margin-top: -50px;
+}
+
+.Acara p {
+    font-size: 1.1rem;
+}
+
+.Acara .text {
+    font-size: 1.1rem;
+}
+
+.Acara .card {
+    background-color: rgba(225, 225, 225, 0.2) !important;
+    color: black !important;
+    border: 1px solid #999;
+    border-top: 1px solid #999;
+}
+
+.Acara .card-header {
+    border-bottom: 1px solid #999;
+}
+
+.Acara .card-body {
+    font-size: 1rem;
+}
+
+.Acara .card-footer {
+    border: 1px solid #999;
+    font-size: 1rem;
+}
+
+@media (min-width: 768px) {
+    .col-md-6 {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+}
+
+/* Gallery */
+.Gallery h2{
+    color: #493628;
+    font-family: 'sacramento';
+    font-size: 5rem;
+    font-weight: bold;
+    margin: 20px;
+}
+
+.Gallery {
+  background-image: url(bg-2.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 60px 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.Gallery img {
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.Gallery img:hover {
+  transform: scale(1.10);
+  border-radius: 12px;
+}
+
+/* rsvp */
+.Rsvp h2{
+    font-family: 'sacramento';
+    font-size: 4.5rem;
+    font-weight: bold;
+    color: #493628;
+}
+
+.Rsvp {
+    padding-top: 10rem;
+    padding-bottom: 8rem;
+}
+
+.Rsvp p {
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.Rsvp {
+    background-color: var(--ck) ;
+}
+
+.Rsvp .form-label{
+    color: white;
+}
+
+.Rsvp button {
+    background-color: var(--bg);
+    color: white;
+    border: 1px solid var(--bg);
+}
+
+/* Countdown */
+.textCountdown h3 {
+    text-align: center;
+    color: #493628;
+    font-family: 'sacramento';
+    font-size: 5rem;
+    font-weight: bold;
+    padding: 20px;
+    margin-top: 35px;
+}
+
+.textCountdown p {
+    text-align: center;
+    color: var(--bg);
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+#countDown {
+    text-align: center;
+    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(4, 0fr);
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+    margin-top: 15px;
+}
+
+#countDown > div {
+    background-color: #fef3c7; /* kuning muda */
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+#countDown .text-2xl {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #b45309; /* cokelat/oranye gelap */
+}
+
+#countDown .text-sm {
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+    color: #92400e;
+}
+
+.countDown-bg {
+    background-image: url(bg-1.jpg); /* ganti dengan path gambar kamu */
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    padding: 150px 20px; /* tambahkan padding agar konten tidak terlalu sempit */
+}
+
+/* Penutup */
+.Penutup {
+    background-color: var(--ck);
+}
+
+.Penutup h2 {
+    color: #493628;
+    font-family: 'sacramento';
+    font-size: 5rem;
+    font-weight: bold;
+    margin: 25px;
+}
+
+/* bunga-penutup */
+.bunga-penutup {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 35%;
+  height: auto;
+}
+
+/* musik */
+.music-control {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: #ffffffcc;
+  padding: 10px;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  z-index: 9999;
+}
+
+.music-control button {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #333;
+}
